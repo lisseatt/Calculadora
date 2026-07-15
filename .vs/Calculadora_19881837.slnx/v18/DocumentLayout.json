@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 8 net maui\\calculadora_19881837\\calculadora_19881837\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|solutionrelative:calculadora_19881837\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 8 net maui\\calculadora_19881837\\calculadora_19881837\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|solutionrelative:calculadora_19881837\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 8 net maui\\calculadora_19881837\\calculadora_19881837\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|solutionrelative:calculadora_19881837\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 8 net maui\\calculadora_19881837\\calculadora_19881837\\calculadora.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5433B996-3B49-8AF3-FEE9-4AA9A0071041}|Calculadora_19881837\\Calculadora_19881837.csproj|solutionrelative:calculadora_19881837\\calculadora.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "Calculadora_19881837\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAASwEQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:57:04.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Calculadora_19881837\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\MainPage.xaml",
+              "RelativeToolTip": "Calculadora_19881837\\MainPage.xaml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-15T13:50:55.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Calculadora_19881837\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\App.xaml.cs",
+              "RelativeToolTip": "Calculadora_19881837\\App.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T16:05:57.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\App.xaml",
+              "RelativeDocumentMoniker": "Calculadora_19881837\\App.xaml",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\App.xaml",
+              "RelativeToolTip": "Calculadora_19881837\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-13T16:05:51.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calculadora.xaml",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\Calculadora.xaml",
+              "RelativeDocumentMoniker": "Calculadora_19881837\\Calculadora.xaml",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 8 Net Maui\\Calculadora_19881837\\Calculadora_19881837\\Calculadora.xaml",
+              "RelativeToolTip": "Calculadora_19881837\\Calculadora.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-13T16:03:28.173Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

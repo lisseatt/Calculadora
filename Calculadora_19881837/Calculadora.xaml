@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora_19881837.Calculadora"
+             Title="Calculadora">
+    
+    <ContentPage.Resources>
+            <ResourceDictionary>
+                <Style TargetType="Button">
+                    <Setter Property="BackgroundColor" Value="LightGray" />
+                    <Setter Property="TextColor" Value="Black" />
+                    <Setter Property="FontSize" Value="24" />
+                    <Setter Property="FontAttributes" Value="Bold" />
+                    <Setter Property="HorizontalOptions" Value="Fill" />
+                    <Setter Property="VerticalOptions" Value="Fill" />
+                    <Setter Property="Margin" Value="2" />
+                </Style>
+            </ResourceDictionary>
+        </ContentPage.Resources>
+
+        <ScrollView>
+            <Grid RowDefinitions="Auto,1*,1*,1*,1*" ColumnDefinitions="1*,1*,1*,1*">
+                <Label x:Name="ResultLabel" 
+                   Text="0" 
+                   FontSize="36" 
+                   HorizontalTextAlignment="End" 
+                   VerticalTextAlignment="Center" 
+                   Grid.Row="0" 
+                   Grid.Column="0" 
+                   Grid.ColumnSpan="4" 
+                   Padding="10" />
+
+                <Button Text="7" Grid.Row="1" Grid.Column="0" />
+                <Button Text="8" Grid.Row="1" Grid.Column="1" />
+                <Button Text="9" Grid.Row="1" Grid.Column="2" />
+                <Button Text="/" Grid.Row="1" Grid.Column="3" />
+
+                <Button Text="4" Grid.Row="2" Grid.Column="0" />
+                <Button Text="5" Grid.Row="2" Grid.Column="1" />
+                <Button Text="6" Grid.Row="2" Grid.Column="2" />
+                <Button Text="*" Grid.Row="2" Grid.Column="3" />
+
+                <Button Text="1" Grid.Row="3" Grid.Column="0" />
+                <Button Text="2" Grid.Row="3" Grid.Column="1" />
+                <Button Text="3" Grid.Row="3" Grid.Column="2" />
+                <Button Text="-" Grid.Row="3" Grid.Column="3" />
+
+                <Button Text="." Grid.Row="4" Grid.Column="0" />
+                <Button Text="0" Grid.Row="4" Grid.Column="1" />
+                <Button Text="=" Grid.Row="4" Grid.Column="2" />
+                <Button Text="+" Grid.Row="4" Grid.Column="3" />
+            </Grid>
+        </ScrollView>
+    </ContentPage>
